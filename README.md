@@ -1,6 +1,6 @@
 # atonughosh.com
 
-Personal website of **Atonu Ghosh** — IoT, Edge & LPWAN systems researcher (PhD, IIT Kharagpur; Research Intern, Samsung R&D Institute India).
+Personal website of **Atonu Ghosh** — IoT, LPWAN & embedded security researcher (PhD, IIT Kharagpur, Thesis Defended; former Research Intern, Samsung R&D Institute India).
 
 A single-page, fully static site — no build step, no framework. It deploys as-is to GitHub Pages.
 
